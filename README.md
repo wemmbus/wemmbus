@@ -66,7 +66,7 @@ $\color{#b893e5}{\textsf{ ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎ s
   width="500"
   width="850"/>
 
-[syswide info](https://www.patreon.com/ventiirl/about) ⭑ [join my smp](https://smphill.straw.page/) ⭑ creds: [1](https://www.tumblr.com/thecutestgrotto/774039070046404608/please-i-beg-you-how-to-train-your-dragon?source=share) [2](https://x.com/PipePie_) [3](https://www.instagram.com/miyo_wwpi/)
+[syswide info](https://github.com/windbornebard) ⭑ [join my smp](https://smphill.straw.page/) ⭑ creds: [1](https://www.tumblr.com/thecutestgrotto/774039070046404608/please-i-beg-you-how-to-train-your-dragon?source=share) [2](https://x.com/PipePie_) [3](https://www.instagram.com/miyo_wwpi/)
       <br>
          <br>
 <p align="center"> 
@@ -76,7 +76,7 @@ $\color{#b893e5}{\textsf{ ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎  ‎ ‎ s
 
    <a href="https://hits.sh/github.com/wemmbus/"><img alt="Hits" src="https://hits.sh/github.com/wemmbus.svg?label=night%20lights%20%E2%AD%91&extraCount=264&color=c57e52&labelColor=481f54"/></a>
    
-wemmbu count: $\color{yellow}{\text{56}}$
+wemmbu count: $\color{yellow}{\text{64}}$
    
 GIFT ME MORE WEMMBU PONIES ^_^
 
